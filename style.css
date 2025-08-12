@@ -1,0 +1,35 @@
+*{
+    margin-bottom: 0 !important;
+}
+.backclr{
+    background-color:#c8a5c2!important;
+    color:white;
+}
+.backclr:hover{
+    border-radius: 20px;
+
+}
+.backclr a{
+    color: white;
+}
+.foot{
+     text-align: center;
+     padding: 20px;
+     background-color:#c8a5c2!important;
+     color: black;
+}
+footer{
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.navbar-brand{
+    color:black!important;
+}
+body{
+    background-color: #fbf5ec!important;
+}
+.card img:hover{
+       transform: scale(1.1);
+       transition:transform 0.03 sec ease-in-out;
+}
+
